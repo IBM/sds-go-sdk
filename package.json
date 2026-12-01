@@ -14,7 +14,7 @@
     "semantic-release": "semantic-release"
   },
   "dependencies": {
-    "glob": "^13.0.0",
+    "glob": "^14.0.6",
     "tar": "^7.5.7"
   }
 }
